@@ -22,7 +22,7 @@ Total: **85,143** lines of code across **798** files in the top 5 languages.
 | Svg | 494 | 1 | 0 | 1 |
 | Makefile | 163 | 1 | 30 | 1 |
 | Dockerfile | 43 | 5 | 20 | 1 |
-| Markdown | 0 | 8,663 | 3,045 | 100 |
+| Markdown | 0 | 8,664 | 3,044 | 100 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.5` (2026-11-22)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 46
 
 ## Popularity
 
-- **Stars**: 7,337 · **Forks**: 577 · **Open issues**: 1,342 · **Contributors**: 253
+- **Stars**: 7,340 · **Forks**: 577 · **Open issues**: 1,342 · **Contributors**: 253
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 2123 · **Open PRs**: 1 · **Closed issues**: 1302 · **Open issues**: 40 · **Commits**: 2451
+- **Releases**: 107 · **Merged PRs**: 2124 · **Open PRs**: 1 · **Closed issues**: 1302 · **Open issues**: 40 · **Commits**: 2452
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 46 | 1 | 6 | 0 | 44 |
-| last60d | 2026-10-01 | 2 | 80 | 1 | 13 | 0 | 75 |
-| 90d | 2026-09-01 | 6 | 117 | 1 | 24 | 1 | 127 |
-| last180d | 2026-06-03 | 9 | 204 | 1 | 46 | 2 | 213 |
-| 360d | 2025-12-05 | 11 | 303 | 1 | 76 | 6 | 346 |
-| last720d | 2024-12-10 | 15 | 510 | 1 | 129 | 11 | 551 |
+| 30d | 2026-11-01 | 1 | 36 | 1 | 6 | 0 | 45 |
+| last60d | 2026-10-02 | 2 | 81 | 1 | 13 | 0 | 76 |
+| 90d | 2026-09-02 | 6 | 118 | 1 | 23 | 1 | 128 |
+| last180d | 2026-06-04 | 9 | 204 | 1 | 46 | 2 | 214 |
+| 360d | 2025-12-06 | 11 | 304 | 1 | 76 | 6 | 347 |
+| last720d | 2024-12-11 | 15 | 511 | 1 | 129 | 11 | 552 |
 
 ## Release assets
 
@@ -124,4 +124,4 @@ Install metadata for gopass lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:11:59Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:40:12Z._
