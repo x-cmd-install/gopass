@@ -22,15 +22,14 @@ x install gopass
 | Svg | 707 | 7 | 24 | 2 |
 | Makefile | 163 | 1 | 30 | 1 |
 | Dockerfile | 43 | 5 | 20 | 1 |
-| Markdown | 0 | 8,715 | 3,034 | 100 |
+| Markdown | 0 | 8,727 | 3,037 | 100 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **9.2 / 10**
+总评分: **9.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 10/21 approved changesets -- score normalized to 4
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
@@ -42,7 +41,7 @@ x install gopass
 ## 发布
 
 - **最新版本**: `v1.17.5` (2026-11-22)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 46 个
 
 ## 流行度
@@ -51,18 +50,18 @@ x install gopass
 
 ## 累计统计
 
-- **发布数**: 107 · **已合并 PR**: 2130 · **开放 PR**: 12 · **已关闭 issue**: 1302 · **开放 issue**: 42 · **提交数**: 2458
+- **发布数**: 107 · **已合并 PR**: 2131 · **开放 PR**: 12 · **已关闭 issue**: 1302 · **开放 issue**: 42 · **提交数**: 2459
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 39 | 12 | 6 | 2 | 51 |
-| last60d | 2026-10-06 | 2 | 78 | 12 | 12 | 2 | 82 |
-| 90d | 2026-09-06 | 6 | 124 | 12 | 22 | 3 | 134 |
-| last180d | 2026-06-08 | 8 | 209 | 12 | 46 | 4 | 220 |
-| 360d | 2025-12-10 | 11 | 309 | 12 | 76 | 8 | 353 |
-| last720d | 2024-12-15 | 15 | 515 | 12 | 128 | 13 | 557 |
+| 30d | 2026-11-06 | 1 | 40 | 12 | 6 | 2 | 52 |
+| last60d | 2026-10-07 | 2 | 79 | 12 | 12 | 2 | 83 |
+| 90d | 2026-09-07 | 6 | 124 | 12 | 22 | 3 | 135 |
+| last180d | 2026-06-09 | 8 | 209 | 12 | 44 | 4 | 221 |
+| 360d | 2025-12-11 | 11 | 310 | 12 | 76 | 8 | 354 |
+| last720d | 2024-12-16 | 15 | 516 | 12 | 128 | 13 | 558 |
 
 ## Release 资产
 
@@ -124,4 +123,4 @@ gopass 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T07:53:25Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T07:40:19Z._

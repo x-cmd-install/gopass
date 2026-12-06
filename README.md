@@ -22,15 +22,14 @@ Total: **85,468** lines of code across **799** files in the top 5 languages.
 | Svg | 707 | 7 | 24 | 2 |
 | Makefile | 163 | 1 | 30 | 1 |
 | Dockerfile | 43 | 5 | 20 | 1 |
-| Markdown | 0 | 8,715 | 3,034 | 100 |
+| Markdown | 0 | 8,727 | 3,037 | 100 |
 
 ## OpenSSF Scorecard
 
-Overall score: **9.2 / 10**
+Overall score: **9.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 10/21 approved changesets -- score normalized to 4
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
@@ -42,7 +41,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.5` (2026-11-22)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 46
 
 ## Popularity
@@ -51,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 107 · **Merged PRs**: 2130 · **Open PRs**: 12 · **Closed issues**: 1302 · **Open issues**: 42 · **Commits**: 2458
+- **Releases**: 107 · **Merged PRs**: 2131 · **Open PRs**: 12 · **Closed issues**: 1302 · **Open issues**: 42 · **Commits**: 2459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 39 | 12 | 6 | 2 | 51 |
-| last60d | 2026-10-06 | 2 | 78 | 12 | 12 | 2 | 82 |
-| 90d | 2026-09-06 | 6 | 124 | 12 | 22 | 3 | 134 |
-| last180d | 2026-06-08 | 8 | 209 | 12 | 46 | 4 | 220 |
-| 360d | 2025-12-10 | 11 | 309 | 12 | 76 | 8 | 353 |
-| last720d | 2024-12-15 | 15 | 515 | 12 | 128 | 13 | 557 |
+| 30d | 2026-11-06 | 1 | 40 | 12 | 6 | 2 | 52 |
+| last60d | 2026-10-07 | 2 | 79 | 12 | 12 | 2 | 83 |
+| 90d | 2026-09-07 | 6 | 124 | 12 | 22 | 3 | 135 |
+| last180d | 2026-06-09 | 8 | 209 | 12 | 44 | 4 | 221 |
+| 360d | 2025-12-11 | 11 | 310 | 12 | 76 | 8 | 354 |
+| last720d | 2024-12-16 | 15 | 516 | 12 | 128 | 13 | 558 |
 
 ## Release assets
 
@@ -124,4 +123,4 @@ Install metadata for gopass lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:53:25Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:40:18Z._
