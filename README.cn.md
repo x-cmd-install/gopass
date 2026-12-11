@@ -14,19 +14,19 @@ x install gopass
 
 ## 代码洞察
 
-合计: **85,851** 行代码（覆盖前 5 种语言、共 **799** 个文件）。
+合计: **86,198** 行代码（覆盖前 5 种语言、共 **801** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 84,938 | 8,969 | 17,843 | 695 |
-| Svg | 707 | 7 | 24 | 2 |
+| Go | 85,779 | 9,037 | 18,028 | 698 |
+| Svg | 213 | 6 | 24 | 1 |
 | Makefile | 163 | 1 | 30 | 1 |
 | Dockerfile | 43 | 5 | 20 | 1 |
-| Markdown | 0 | 8,753 | 3,046 | 100 |
+| Markdown | 0 | 8,769 | 3,049 | 100 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **9.4 / 10**
+总评分: **9.3 / 10**
 
 评分最低的几项:
 
@@ -40,79 +40,79 @@ x install gopass
 
 ## 发布
 
-- **最新版本**: `v1.17.7` (2026-12-07)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v1.17.8` (2026-12-10)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 46 个
 
 ## 流行度
 
-- **Star**: 7,367 · **Fork**: 580 · **开放 issue**: 1,347 · **贡献者**: 252
+- **Star**: 7,372 · **Fork**: 581 · **开放 issue**: 1,354 · **贡献者**: 253
 
 ## 累计统计
 
-- **发布数**: 109 · **已合并 PR**: 2151 · **开放 PR**: 9 · **已关闭 issue**: 1302 · **开放 issue**: 45 · **提交数**: 2480
+- **发布数**: 110 · **已合并 PR**: 2160 · **开放 PR**: 7 · **已关闭 issue**: 1306 · **开放 issue**: 48 · **提交数**: 2489
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 60 | 9 | 5 | 5 | 71 |
-| last60d | 2026-10-11 | 3 | 91 | 9 | 11 | 5 | 92 |
-| 90d | 2026-09-11 | 5 | 134 | 9 | 19 | 5 | 135 |
-| last180d | 2026-06-13 | 10 | 230 | 9 | 43 | 7 | 240 |
-| 360d | 2025-12-15 | 12 | 329 | 9 | 76 | 11 | 368 |
-| last720d | 2024-12-20 | 17 | 535 | 9 | 128 | 16 | 578 |
+| 30d | 2026-11-11 | 4 | 69 | 7 | 8 | 9 | 80 |
+| last60d | 2026-10-12 | 4 | 99 | 7 | 14 | 9 | 101 |
+| 90d | 2026-09-12 | 6 | 142 | 7 | 22 | 9 | 144 |
+| last180d | 2026-06-14 | 11 | 239 | 7 | 46 | 11 | 249 |
+| 360d | 2025-12-16 | 13 | 338 | 7 | 79 | 15 | 377 |
+| last720d | 2024-12-21 | 18 | 544 | 7 | 131 | 20 | 587 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gopass-1.17.7-darwin-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-amd64.tar.gz) | 8.9 MiB | `native/darwin/x64` |
-| [gopass-1.17.7-darwin-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-amd64.tar.gz.sbom.json) | 134.1 KiB | `native/darwin/x64` |
-| [gopass-1.17.7-darwin-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-arm64.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
-| [gopass-1.17.7-darwin-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-darwin-arm64.tar.gz.sbom.json) | 134.1 KiB | `native/darwin/arm64` |
-| [gopass-1.17.7-freebsd-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-amd64.tar.gz) | 9.2 MiB | `native/linux/x64` |
-| [gopass-1.17.7-freebsd-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-amd64.tar.gz.sbom.json) | 140.5 KiB | `other` |
-| [gopass-1.17.7-freebsd-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-arm64.tar.gz) | 8.3 MiB | `native/linux/arm64` |
-| [gopass-1.17.7-freebsd-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-arm64.tar.gz.sbom.json) | 140.5 KiB | `other` |
-| [gopass-1.17.7-freebsd-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-armv6.tar.gz) | 8.7 MiB | `native/linux/arm` |
-| [gopass-1.17.7-freebsd-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-armv6.tar.gz.sbom.json) | 140.5 KiB | `other` |
-| [gopass-1.17.7-freebsd-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-armv7.tar.gz) | 8.7 MiB | `native/linux/arm` |
-| [gopass-1.17.7-freebsd-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-freebsd-armv7.tar.gz.sbom.json) | 140.5 KiB | `other` |
-| [gopass-1.17.7-linux-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-amd64.tar.gz) | 9.5 MiB | `native/linux/x64` |
-| [gopass-1.17.7-linux-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-amd64.tar.gz.sbom.json) | 141.8 KiB | `native/linux/x64` |
-| [gopass-1.17.7-linux-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-arm64.tar.gz) | 8.6 MiB | `native/linux/arm64` |
-| [gopass-1.17.7-linux-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-arm64.tar.gz.sbom.json) | 141.8 KiB | `native/linux/arm64` |
-| [gopass-1.17.7-linux-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-armv6.tar.gz) | 9.0 MiB | `native/linux/arm` |
-| [gopass-1.17.7-linux-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-armv6.tar.gz.sbom.json) | 141.8 KiB | `native/linux/arm` |
-| [gopass-1.17.7-linux-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-armv7.tar.gz) | 9.0 MiB | `native/linux/arm` |
-| [gopass-1.17.7-linux-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-linux-armv7.tar.gz.sbom.json) | 141.8 KiB | `native/linux/arm` |
-| [gopass-1.17.7-openbsd-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-amd64.tar.gz) | 8.8 MiB | `native/linux/x64` |
-| [gopass-1.17.7-openbsd-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-amd64.tar.gz.sbom.json) | 132.6 KiB | `other` |
-| [gopass-1.17.7-openbsd-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-arm64.tar.gz) | 7.9 MiB | `native/linux/arm64` |
-| [gopass-1.17.7-openbsd-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-arm64.tar.gz.sbom.json) | 132.6 KiB | `other` |
-| [gopass-1.17.7-openbsd-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-armv6.tar.gz) | 8.3 MiB | `native/linux/arm` |
-| [gopass-1.17.7-openbsd-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-armv6.tar.gz.sbom.json) | 132.6 KiB | `other` |
-| [gopass-1.17.7-openbsd-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-armv7.tar.gz) | 8.3 MiB | `native/linux/arm` |
-| [gopass-1.17.7-openbsd-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-openbsd-armv7.tar.gz.sbom.json) | 132.6 KiB | `other` |
-| [gopass-1.17.7-windows-amd64.zip](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-windows-amd64.zip) | 9.4 MiB | `native/win/x64` |
-| [gopass-1.17.7-windows-amd64.zip.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-windows-amd64.zip.sbom.json) | 143.3 KiB | `native/win/x64` |
-| [gopass-1.17.7-windows-arm64.zip](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-windows-arm64.zip) | 8.4 MiB | `native/win/arm64` |
-| [gopass-1.17.7-windows-arm64.zip.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7-windows-arm64.zip.sbom.json) | 143.3 KiB | `native/win/arm64` |
-| [gopass-1.17.7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7.tar.gz) | 2.7 MiB | `native/unknown` |
-| [gopass-1.17.7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7.tar.gz.sbom.json) | 286.1 KiB | `other` |
-| [gopass-x64-windows-1.17.7.msi](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-x64-windows-1.17.7.msi) | 9.7 MiB | `native/win/x64` |
-| [gopass_1.17.7_linux_amd64.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_amd64.deb) | 9.5 MiB | `native/linux/x64` |
-| [gopass_1.17.7_linux_amd64.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_amd64.rpm) | 9.8 MiB | `native/linux/x64` |
-| [gopass_1.17.7_linux_arm64.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_arm64.deb) | 8.6 MiB | `native/linux/arm64` |
-| [gopass_1.17.7_linux_arm64.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_arm64.rpm) | 8.8 MiB | `native/linux/arm64` |
-| [gopass_1.17.7_linux_armv6.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_armv6.deb) | 9.0 MiB | `native/linux/arm` |
-| [gopass_1.17.7_linux_armv6.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_armv6.rpm) | 9.2 MiB | `native/linux/arm` |
-| [gopass_1.17.7_linux_armv7.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_armv7.deb) | 9.0 MiB | `native/linux/arm` |
-| [gopass_1.17.7_linux_armv7.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_linux_armv7.rpm) | 9.2 MiB | `native/linux/arm` |
-| [gopass_1.17.7_SHA256SUMS](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_SHA256SUMS) | 4.2 KiB | `other` |
-| [gopass_1.17.7_SHA256SUMS.sig](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_SHA256SUMS.sig) | 659 B | `other` |
-| [gopass_1.17.7_SHA256SUMS.sigstore.json](https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass_1.17.7_SHA256SUMS.sigstore.json) | 10.1 KiB | `other` |
+| [gopass-1.17.8-darwin-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-amd64.tar.gz) | 8.9 MiB | `native/darwin/x64` |
+| [gopass-1.17.8-darwin-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-amd64.tar.gz.sbom.json) | 132.7 KiB | `native/darwin/x64` |
+| [gopass-1.17.8-darwin-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-arm64.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [gopass-1.17.8-darwin-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-arm64.tar.gz.sbom.json) | 132.7 KiB | `native/darwin/arm64` |
+| [gopass-1.17.8-freebsd-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-amd64.tar.gz) | 9.2 MiB | `native/linux/x64` |
+| [gopass-1.17.8-freebsd-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-amd64.tar.gz.sbom.json) | 139.1 KiB | `other` |
+| [gopass-1.17.8-freebsd-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-arm64.tar.gz) | 8.3 MiB | `native/linux/arm64` |
+| [gopass-1.17.8-freebsd-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-arm64.tar.gz.sbom.json) | 139.1 KiB | `other` |
+| [gopass-1.17.8-freebsd-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-armv6.tar.gz) | 8.7 MiB | `native/linux/arm` |
+| [gopass-1.17.8-freebsd-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-armv6.tar.gz.sbom.json) | 139.1 KiB | `other` |
+| [gopass-1.17.8-freebsd-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-armv7.tar.gz) | 8.7 MiB | `native/linux/arm` |
+| [gopass-1.17.8-freebsd-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-armv7.tar.gz.sbom.json) | 139.1 KiB | `other` |
+| [gopass-1.17.8-linux-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-amd64.tar.gz) | 9.5 MiB | `native/linux/x64` |
+| [gopass-1.17.8-linux-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-amd64.tar.gz.sbom.json) | 140.3 KiB | `native/linux/x64` |
+| [gopass-1.17.8-linux-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-arm64.tar.gz) | 8.6 MiB | `native/linux/arm64` |
+| [gopass-1.17.8-linux-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-arm64.tar.gz.sbom.json) | 140.3 KiB | `native/linux/arm64` |
+| [gopass-1.17.8-linux-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv6.tar.gz) | 9.0 MiB | `native/linux/arm` |
+| [gopass-1.17.8-linux-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv6.tar.gz.sbom.json) | 140.3 KiB | `native/linux/arm` |
+| [gopass-1.17.8-linux-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv7.tar.gz) | 9.0 MiB | `native/linux/arm` |
+| [gopass-1.17.8-linux-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv7.tar.gz.sbom.json) | 140.3 KiB | `native/linux/arm` |
+| [gopass-1.17.8-openbsd-amd64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-amd64.tar.gz) | 8.8 MiB | `native/linux/x64` |
+| [gopass-1.17.8-openbsd-amd64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-amd64.tar.gz.sbom.json) | 131.2 KiB | `other` |
+| [gopass-1.17.8-openbsd-arm64.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-arm64.tar.gz) | 7.9 MiB | `native/linux/arm64` |
+| [gopass-1.17.8-openbsd-arm64.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-arm64.tar.gz.sbom.json) | 131.2 KiB | `other` |
+| [gopass-1.17.8-openbsd-armv6.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-armv6.tar.gz) | 8.3 MiB | `native/linux/arm` |
+| [gopass-1.17.8-openbsd-armv6.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-armv6.tar.gz.sbom.json) | 131.2 KiB | `other` |
+| [gopass-1.17.8-openbsd-armv7.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-armv7.tar.gz) | 8.3 MiB | `native/linux/arm` |
+| [gopass-1.17.8-openbsd-armv7.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-openbsd-armv7.tar.gz.sbom.json) | 131.2 KiB | `other` |
+| [gopass-1.17.8-windows-amd64.zip](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-amd64.zip) | 9.4 MiB | `native/win/x64` |
+| [gopass-1.17.8-windows-amd64.zip.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-amd64.zip.sbom.json) | 141.9 KiB | `native/win/x64` |
+| [gopass-1.17.8-windows-arm64.zip](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-arm64.zip) | 8.4 MiB | `native/win/arm64` |
+| [gopass-1.17.8-windows-arm64.zip.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-arm64.zip.sbom.json) | 141.9 KiB | `native/win/arm64` |
+| [gopass-1.17.8.tar.gz](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8.tar.gz) | 4.2 MiB | `native/unknown` |
+| [gopass-1.17.8.tar.gz.sbom.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8.tar.gz.sbom.json) | 283.5 KiB | `other` |
+| [gopass-x64-windows-1.17.8.msi](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-x64-windows-1.17.8.msi) | 9.7 MiB | `native/win/x64` |
+| [gopass_1.17.8_linux_amd64.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_amd64.deb) | 9.5 MiB | `native/linux/x64` |
+| [gopass_1.17.8_linux_amd64.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_amd64.rpm) | 9.8 MiB | `native/linux/x64` |
+| [gopass_1.17.8_linux_arm64.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_arm64.deb) | 8.6 MiB | `native/linux/arm64` |
+| [gopass_1.17.8_linux_arm64.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_arm64.rpm) | 8.8 MiB | `native/linux/arm64` |
+| [gopass_1.17.8_linux_armv6.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv6.deb) | 9.0 MiB | `native/linux/arm` |
+| [gopass_1.17.8_linux_armv6.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv6.rpm) | 9.3 MiB | `native/linux/arm` |
+| [gopass_1.17.8_linux_armv7.deb](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv7.deb) | 9.0 MiB | `native/linux/arm` |
+| [gopass_1.17.8_linux_armv7.rpm](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv7.rpm) | 9.2 MiB | `native/linux/arm` |
+| [gopass_1.17.8_SHA256SUMS](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS) | 4.2 KiB | `other` |
+| [gopass_1.17.8_SHA256SUMS.sig](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS.sig) | 659 B | `other` |
+| [gopass_1.17.8_SHA256SUMS.sigstore.json](https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS.sigstore.json) | 10.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -123,4 +123,4 @@ gopass 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:56:33Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:25:31Z._
