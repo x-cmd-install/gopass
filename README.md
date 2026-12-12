@@ -14,11 +14,11 @@ x install gopass
 
 ## Code insight
 
-Total: **86,198** lines of code across **801** files in the top 5 languages.
+Total: **86,600** lines of code across **802** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 85,779 | 9,037 | 18,028 | 698 |
+| Go | 86,181 | 9,055 | 18,128 | 699 |
 | Svg | 213 | 6 | 24 | 1 |
 | Makefile | 163 | 1 | 30 | 1 |
 | Dockerfile | 43 | 5 | 20 | 1 |
@@ -26,7 +26,7 @@ Total: **86,198** lines of code across **801** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.3 / 10**
+Overall score: **9.2 / 10**
 
 Lowest-scoring checks:
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.8` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 46
 
 ## Popularity
 
-- **Stars**: 7,372 · **Forks**: 581 · **Open issues**: 1,354 · **Contributors**: 253
+- **Stars**: 7,372 · **Forks**: 582 · **Open issues**: 1,354 · **Contributors**: 254
 
 ## Totals (cumulative)
 
-- **Releases**: 110 · **Merged PRs**: 2160 · **Open PRs**: 7 · **Closed issues**: 1306 · **Open issues**: 48 · **Commits**: 2489
+- **Releases**: 110 · **Merged PRs**: 2167 · **Open PRs**: 4 · **Closed issues**: 1311 · **Open issues**: 43 · **Commits**: 2496
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 69 | 7 | 8 | 9 | 80 |
-| last60d | 2026-10-12 | 4 | 99 | 7 | 14 | 9 | 101 |
-| 90d | 2026-09-12 | 6 | 142 | 7 | 22 | 9 | 144 |
-| last180d | 2026-06-14 | 11 | 239 | 7 | 46 | 11 | 249 |
-| 360d | 2025-12-16 | 13 | 338 | 7 | 79 | 15 | 377 |
-| last720d | 2024-12-21 | 18 | 544 | 7 | 131 | 20 | 587 |
+| 30d | 2026-11-12 | 4 | 76 | 4 | 13 | 4 | 87 |
+| last60d | 2026-10-13 | 4 | 106 | 4 | 19 | 4 | 108 |
+| 90d | 2026-09-13 | 6 | 149 | 4 | 27 | 4 | 151 |
+| last180d | 2026-06-15 | 11 | 246 | 4 | 50 | 5 | 256 |
+| 360d | 2025-12-17 | 13 | 345 | 4 | 84 | 10 | 384 |
+| last720d | 2024-12-22 | 18 | 551 | 4 | 136 | 15 | 594 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for gopass lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:25:30Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:57:37Z._
