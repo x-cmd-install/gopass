@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9327912,
       "digest": "sha256:2bc5d1a13b826fa0994c4e88efe8e71a418e2ccb4702b93d10708a2151116010",
-      "download_count": 22,
+      "download_count": 32,
       "created_at": "2026-12-10T21:55:22Z",
       "updated_at": "2026-12-10T21:55:23Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8594559,
       "digest": "sha256:6f24407ca99b8d7e5eef5d2b94ec72cca2f78da26d6a51801963fcf88bedcde6",
-      "download_count": 37,
+      "download_count": 50,
       "created_at": "2026-12-10T21:55:24Z",
       "updated_at": "2026-12-10T21:55:24Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-darwin-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8726139,
       "digest": "sha256:f9bf49f22d6c375f935f3c8e1249d8e79e00414d11ab2652efa0176f23b7baef",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-10T21:55:25Z",
       "updated_at": "2026-12-10T21:55:26Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-freebsd-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 9971438,
       "digest": "sha256:eac2b5104f47cde9b7c441d6f81577b7d2c102389107294944f9ce866cf78d04",
-      "download_count": 157,
+      "download_count": 272,
       "created_at": "2026-12-10T21:55:24Z",
       "updated_at": "2026-12-10T21:55:24Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-amd64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 9001196,
       "digest": "sha256:c139379373aaa736b899e8dd34a12c95785b3c5696f5fde45c8caa89f452d230",
-      "download_count": 22,
+      "download_count": 32,
       "created_at": "2026-12-10T21:55:25Z",
       "updated_at": "2026-12-10T21:55:26Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-arm64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 143689,
       "digest": "sha256:b6f9ae985d728ed56a0b918b1718e59c554ee7ed55e4630ac8b240cec4a9d91b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-10T21:55:33Z",
       "updated_at": "2026-12-10T21:55:34Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-arm64.tar.gz.sbom.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 9432557,
       "digest": "sha256:1d5b4c24d7fda3ad4e5020e2fa198a29d5046c6e38637ea7f1d2c0114e959e5b",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-10T21:55:25Z",
       "updated_at": "2026-12-10T21:55:26Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv6.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 9418974,
       "digest": "sha256:21353e88c1612dd2180c91034927f02dc2b14b14bfacf56a715b11a99e9ba316",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-10T21:55:26Z",
       "updated_at": "2026-12-10T21:55:27Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-linux-armv7.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 9884023,
       "digest": "sha256:e4118157d7f6d1041144ed9488b8b38119cc7d0d3acf72367f4e409dc0b0d89a",
-      "download_count": 128,
+      "download_count": 147,
       "created_at": "2026-12-10T21:55:23Z",
       "updated_at": "2026-12-10T21:55:25Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-amd64.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 8794852,
       "digest": "sha256:faac6e74aeff7ef5784e989b9602feac83cb3751e9c51c0dc9321fcc7b64c318",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-12-10T21:55:27Z",
       "updated_at": "2026-12-10T21:55:28Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8-windows-arm64.zip"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 4404880,
       "digest": "sha256:55ec40b422c4c1babdc3330e061c47e2ba92ab6a79315ed9b0b5ecb375b63b11",
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2026-12-10T21:55:27Z",
       "updated_at": "2026-12-10T21:55:28Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 10176000,
       "digest": "sha256:3a1781cbdb520136732f7f9f6a7e3fab94b96364f23699204d60ce855bcb78d7",
-      "download_count": 14,
+      "download_count": 19,
       "created_at": "2026-12-10T21:55:40Z",
       "updated_at": "2026-12-10T21:55:41Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-x64-windows-1.17.8.msi"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 9972740,
       "digest": "sha256:270c0d55e8ee49196f22aa27f0c26695d10d5101b55417718aba9bca25868945",
-      "download_count": 32,
+      "download_count": 41,
       "created_at": "2026-12-10T21:55:29Z",
       "updated_at": "2026-12-10T21:55:29Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_amd64.deb"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 10244456,
       "digest": "sha256:c0e7d1f747bf47183f76f8d3441413a86b0dfc04ec66258119b8fe2a9cebde90",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-10T21:55:30Z",
       "updated_at": "2026-12-10T21:55:31Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_amd64.rpm"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 9433452,
       "digest": "sha256:d2e51a566a980113b64d5427d3b0c82192d13d74e5d74d270e1e0c19c4f61023",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-10T21:55:28Z",
       "updated_at": "2026-12-10T21:55:28Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv6.deb"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 9666433,
       "digest": "sha256:5a2fad0c8b35f2eceedbe3aa1ee09b2d1aa0d67c41c1bedb573f072830323b50",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-10T21:55:29Z",
       "updated_at": "2026-12-10T21:55:30Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_linux_armv7.rpm"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 4312,
       "digest": "sha256:25b196a2f4692b82d03f009f732b5ec21ce944ffc952206fad8e43bcfbd12a27",
-      "download_count": 238,
+      "download_count": 340,
       "created_at": "2026-12-10T21:55:35Z",
       "updated_at": "2026-12-10T21:55:35Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 659,
       "digest": "sha256:de67480602147d66b202e0f2f42a9f7011b6035064c206394e5a02eb8ff7486e",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-10T21:55:35Z",
       "updated_at": "2026-12-10T21:55:35Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS.sig"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 10307,
       "digest": "sha256:cdcc3d2b8be487c3fea64a71aca0e36b1051c5b387b478382f9f411bd4588a7d",
-      "download_count": 90,
+      "download_count": 143,
       "created_at": "2026-12-10T21:55:35Z",
       "updated_at": "2026-12-10T21:55:35Z",
       "browser_download_url": "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass_1.17.8_SHA256SUMS.sigstore.json"
