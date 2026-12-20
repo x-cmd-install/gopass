@@ -14,11 +14,11 @@ x install gopass
 
 ## Code insight
 
-Total: **117,293** lines of code across **871** files in the top 5 languages.
+Total: **117,472** lines of code across **871** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 116,369 | 10,636 | 23,156 | 767 |
+| Go | 116,548 | 10,652 | 23,191 | 767 |
 | Svg | 707 | 7 | 24 | 2 |
 | Makefile | 158 | 1 | 30 | 1 |
 | Dockerfile | 59 | 9 | 12 | 1 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.18.0` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 49
 
 ## Popularity
 
-- **Stars**: 7,382 · **Forks**: 584 · **Open issues**: 1,357 · **Contributors**: 256
+- **Stars**: 7,383 · **Forks**: 585 · **Open issues**: 1,357 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 112 · **Merged PRs**: 2195 · **Open PRs**: 3 · **Closed issues**: 1315 · **Open issues**: 42 · **Commits**: 2525
+- **Releases**: 112 · **Merged PRs**: 2198 · **Open PRs**: 4 · **Closed issues**: 1316 · **Open issues**: 41 · **Commits**: 2528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 6 | 101 | 3 | 13 | 3 | 115 |
-| last60d | 2026-10-20 | 6 | 124 | 3 | 19 | 3 | 128 |
-| 90d | 2026-09-20 | 8 | 174 | 3 | 30 | 3 | 178 |
-| last180d | 2026-06-22 | 13 | 274 | 3 | 54 | 4 | 285 |
-| 360d | 2025-12-24 | 15 | 373 | 3 | 88 | 9 | 413 |
-| last720d | 2024-12-29 | 20 | 579 | 3 | 138 | 14 | 622 |
+| 30d | 2026-11-20 | 6 | 103 | 4 | 14 | 2 | 80 |
+| last60d | 2026-10-21 | 6 | 126 | 4 | 20 | 2 | 128 |
+| 90d | 2026-09-21 | 8 | 177 | 4 | 31 | 2 | 175 |
+| last180d | 2026-06-23 | 13 | 277 | 4 | 55 | 3 | 288 |
+| 360d | 2025-12-25 | 15 | 376 | 4 | 89 | 8 | 416 |
+| last720d | 2024-12-30 | 20 | 582 | 4 | 139 | 13 | 625 |
 
 ## Release assets
 
@@ -126,4 +126,4 @@ Install metadata for gopass lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:15:48Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:04:25Z._
