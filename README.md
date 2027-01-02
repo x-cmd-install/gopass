@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,401 · **Forks**: 595 · **Open issues**: 1,361 · **Contributors**: 266
+- **Stars**: 7,402 · **Forks**: 597 · **Open issues**: 1,361 · **Contributors**: 266
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 2246 · **Open PRs**: 3 · **Closed issues**: 1319 · **Open issues**: 42 · **Commits**: 2578
+- **Releases**: 115 · **Merged PRs**: 2246 · **Open PRs**: 12 · **Closed issues**: 1319 · **Open issues**: 42 · **Commits**: 2578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 8 | 110 | 3 | 14 | 4 | 122 |
-| last60d | 2026-11-02 | 9 | 158 | 3 | 21 | 4 | 175 |
-| 90d | 2026-10-03 | 10 | 200 | 3 | 27 | 4 | 205 |
-| last180d | 2026-07-05 | 16 | 318 | 3 | 53 | 5 | 333 |
-| 360d | 2026-01-06 | 18 | 424 | 3 | 87 | 11 | 466 |
-| last720d | 2025-01-11 | 23 | 620 | 3 | 136 | 16 | 666 |
+| 30d | 2026-12-03 | 8 | 108 | 12 | 14 | 3 | 122 |
+| last60d | 2026-11-03 | 9 | 156 | 12 | 21 | 4 | 175 |
+| 90d | 2026-10-04 | 10 | 198 | 12 | 27 | 4 | 205 |
+| last180d | 2026-07-06 | 16 | 316 | 12 | 53 | 5 | 333 |
+| 360d | 2026-01-07 | 18 | 423 | 12 | 87 | 11 | 466 |
+| last720d | 2025-01-12 | 23 | 618 | 12 | 136 | 16 | 666 |
 
 ## Release assets
 
@@ -126,4 +126,4 @@ Install metadata for gopass lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:58:00Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:22:52Z._
